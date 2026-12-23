@@ -42,7 +42,7 @@ window.SITE_DATA = {
   home: {
     dividerTitle: "Home",
     introParagraphs: [
-      "Welcome to my website! I'm Raunak Karn, and I use this site to share the projects I build, experiments I run, and notes from the things I learn along the way.",
+      "Welcome to my website! I'm Raunak Karn, and I am 20 years old, experiments I run, and notes from the things I learn along the way.",
       "Take a look at the Projects page to see clickable write-ups with photos, specs, and parts lists, or read more about me on the About Me page."
     ]
   },
