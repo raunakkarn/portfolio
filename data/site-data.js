@@ -30,9 +30,6 @@ window.SITE_DATA = {
   //    Supported icon keys: "youtube", "instagram", "twitter", "linkedin", "github"
   // --------------------------------------------------------------------------
   headerSocials: [
-    { icon: "youtube", label: "YouTube", url: "https://youtube.com/" },
-    { icon: "instagram", label: "Instagram", url: "https://instagram.com/" },
-    { icon: "twitter", label: "Twitter / X", url: "https://x.com/" },
     { icon: "linkedin", label: "LinkedIn", url: "https://linkedin.com/" }
   ],
 
