@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Background section photo placeholder">
+  <rect width="600" height="600" fill="#e6ecf0"/>
+  <circle cx="300" cy="300" r="190" fill="#d5e2ea"/>
+  <circle cx="300" cy="300" r="110" fill="#b8cedb"/>
+  <text x="300" y="294" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#2c7da0">Background</text>
+  <text x="300" y="328" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4f6472">Photo Here</text>
+</svg>

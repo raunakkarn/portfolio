@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-label="Project 4 image placeholder">
+  <rect width="960" height="600" fill="#eceff3"/>
+  <rect x="28" y="28" width="904" height="544" fill="none" stroke="#ccd2da" stroke-width="2" stroke-dasharray="10 8"/>
+  <rect x="405" y="190" width="150" height="115" rx="6" fill="none" stroke="#6f7d8f" stroke-width="4"/>
+  <circle cx="480" cy="248" r="28" fill="none" stroke="#6f7d8f" stroke-width="4"/>
+  <path d="M 442 190 L 456 168 L 504 168 L 518 190" fill="none" stroke="#6f7d8f" stroke-width="4" stroke-linejoin="round"/>
+  <text x="480" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#3a3a3a">Project 4 Photo</text>
+  <text x="480" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#777777">Replace with your build photo</text>
+</svg>

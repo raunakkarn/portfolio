@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Portrait placeholder">
+  <rect width="900" height="560" fill="#eceef0"/>
+  <rect x="24" y="24" width="852" height="512" fill="none" stroke="#cfd4da" stroke-width="2" stroke-dasharray="10 8"/>
+  <circle cx="450" cy="222" r="56" fill="#cfd4da"/>
+  <path d="M 350 360 C 350 298, 550 298, 550 360 Z" fill="#cfd4da"/>
+  <text x="450" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#555e68">Your Photo Here</text>
+  <text x="450" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#7d8792">Replace assets/images/profile-placeholder.svg in data/site-data.js</text>
+</svg>
