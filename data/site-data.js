@@ -245,7 +245,7 @@ window.SITE_DATA = {
   contact: {
     intro:
       "Have a question about a project or want to get in touch? Update your real email, links, and optional mailing address in data/site-data.js.",
-    email: "hello@example.com",
+    email: "raunakkarn234@gmail.com",
     emailNote: "For inquiries, collaborations, and general messages. Replace with your real email address.",
     communityTitle: "Projects & Collaborations",
     communityText:
@@ -253,12 +253,9 @@ window.SITE_DATA = {
     communityLinkLabel: "View Projects",
     communityLinkUrl: "projects.html",
     // Set mailingAddress to "" to hide this block
-    mailingAddressTitle: "Mailing Address",
-    mailingAddress: "Raunak Karn\nPO Box or Street Address\nCity, Postal Code\nCountry",
+    //mailingAddressTitle: "Mailing Address",
+    //mailingAddress: "Raunak Karn\nPO Box or Street Address\nCity, Postal Code\nCountry",
     socials: [
-      { name: "YouTube", handle: "@your-channel", url: "https://youtube.com/" },
-      { name: "Instagram", handle: "@your-handle", url: "https://instagram.com/" },
-      { name: "Twitter / X", handle: "@your-handle", url: "https://x.com/" },
       { name: "LinkedIn", handle: "in/your-profile", url: "https://linkedin.com/" },
       { name: "GitHub", handle: "@your-handle", url: "https://github.com/" }
     ]
